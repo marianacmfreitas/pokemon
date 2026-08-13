@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var pokemon={
+           Nome: 'Geodude',
+            Número_da_Pokédex: '074',
+            Tipo:'Pedra / Terrestre',
+            Nível:'1',
+            Vida:'40',
+            Energia:0,
+            Altura:'0,4 m',
+            Peso:'20,0 kg',
+            Força:'80',
+            Defesa:'100',
+            Velocidade:'20',
+            Habilidade:'Cabeça de Pedra',
+            Ataques:'Investida, Defesa Circular, Lançamento de Pedras, Magnitude, Rolar, Terremoto,',
+            Fraqueza:'Água, Planta, Gelo, Lutador, Terra e Aço',
+            Evolução:'25',
+            Posicao:0,
+            ataque:0,
+            dormir:0,
+            
+
+            andar(){
+                alert('O pokemon andou')
+                this.Posicao = this.Posicao + 10
+            }, 
+            verpassos(){
+                alert(this.Posicao)
+            },
+
+            comer(){
+                alert('O pokemon comeu')
+                this.Energia = this.Energia + 1
+            },
+
+            verEnergia(){
+                alert(this.Energia)
+            },
+
+            ataque(){
+                alert('O pokemon atacou')
+                this.Energia = this.Energia -2
+            },
+
+            verEnergiaperdida(){
+                alert(this.Energia)
+            },
+
+             dormiu(){
+                alert('O pokemon dormiu')
+                this.dormir = this.dormir + 5
+            }, 
+            verEnergiarecuperada(){
+                alert(this.dormir)
+            },
+
+        }
+
+        pokemon.andar()
+        pokemon.verpassos()
+        pokemon.andar()
+        pokemon.verpassos()
+
+        pokemon.comer()
+        pokemon.verEnergia()
+        pokemon.comer()
+        pokemon.verEnergia()
+
+        pokemon.ataque()
+        pokemon.verEnergiaperdida()
+
+        pokemon.dormiu()
+        pokemon.verEnergiarecuperada()
+
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
